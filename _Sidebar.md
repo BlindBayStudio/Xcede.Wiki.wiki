@@ -1,0 +1,4 @@
+- [Plugin Development](https://github.com/BlindBayStudio/Xcede.Wiki/wiki/Plugin-Development)
+  - [Discoverable Types](https://github.com/BlindBayStudio/Xcede.Wiki/wiki/Plugin-Development:-Discoverable-Types)
+  - [Injectable Types](https://github.com/BlindBayStudio/Xcede.Wiki/wiki/Plugin-Development:-Injectable-Types)
+- Library Organization
