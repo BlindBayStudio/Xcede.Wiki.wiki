@@ -6,7 +6,8 @@ Xcede provides access to the media server using constructor injection. See [Inje
 
 example:
 
-`class Plugin : IPlugin
+```C#
+class Plugin : IPlugin
 {
     private readonly ILogger logger;
 
@@ -14,5 +15,6 @@ example:
     {
         this.logger = logger;
     }
-}`
+}
+```
 
