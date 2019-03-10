@@ -11,7 +11,7 @@ class Plugin : IPlugin
 {
     private readonly ILogger logger;
 
-    public Plugin()
+    public Plugin(ILogger logger)
     {
         this.logger = logger;
     }
