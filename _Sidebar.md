@@ -1,3 +1,4 @@
+- [Home](https://github.com/BlindBayStudio/Xcede.Wiki/wiki)
 - Plugin Development
   - [Getting Started](https://github.com/BlindBayStudio/Xcede.Wiki/wiki/Plugin-Development)
   - [Discoverable Types](https://github.com/BlindBayStudio/Xcede.Wiki/wiki/Discoverable-Types)
