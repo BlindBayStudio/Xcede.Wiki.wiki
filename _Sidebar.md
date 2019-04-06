@@ -1,6 +1,7 @@
 - [Home](https://github.com/BlindBayStudio/Xcede.Wiki/wiki)
 - Library Organization
-  - [TV Structure](https://github.com/BlindBayStudio/Xcede.Wiki/wiki/TV-Structure)
+  - [Movie Library Structure](https://github.com/BlindBayStudio/Xcede.Wiki/wiki/Movie-Structure)
+  - [TV Library Structure](https://github.com/BlindBayStudio/Xcede.Wiki/wiki/TV-Structure)
 - [Plugin Development](https://github.com/BlindBayStudio/Xcede.Wiki/wiki/Plugin-Development)
   - [Discoverable Types](https://github.com/BlindBayStudio/Xcede.Wiki/wiki/Discoverable-Types)
   - [Injectable Types](https://github.com/BlindBayStudio/Xcede.Wiki/wiki/Injectable-Types)
