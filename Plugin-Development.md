@@ -7,7 +7,7 @@ Xcede provides access to the media server using constructor injection. See [Inje
 example:
 
 ```C#
-using Xcede.Common.Interfaces
+using Xcede.Common.Interfaces;
 using Xcede.Common.Logging;
 
 public class Plugin : IPlugin
